@@ -13,10 +13,10 @@ Daftar lengkap **semua materi yang perlu dipelajari** dari nol hingga level Expe
 - [ ] Operasi Logika Bitwise dasar (`AND`, `OR`) — dasar cara kerja Subnet Mask
 
 ### 0.2 Sistem Operasi & CLI Dasar
-- [ ] Pengenalan Windows Command Prompt & PowerShell untuk jaringan (`ipconfig`, `ping`, `tracert`, `nslookup`, `arp -a`, `netstat`, `route print`)
-- [ ] Dasar Linux CLI (`pwd`, `ls`, `cd`, `cat`, `grep`, `nano`/`vim`, `sudo`, file permissions)
-- [ ] Dasar perintah jaringan di Linux (`ip a`, `ip route`, `ss`, `ping`, `traceroute`, `dig`, `curl`)
-- [ ] Pengenalan SSH & Telnet (remote access menggunakan PuTTY / Windows Terminal / OpenSSH)
+- [x] Pengenalan Windows Command Prompt & PowerShell untuk jaringan (`ipconfig`, `ping`, `tracert`, `nslookup`, `arp -a`, `netstat`, `route print`)
+- [x] Dasar Linux CLI (`pwd`, `ls`, `cd`, `cat`, `grep`, `nano`/`vim`, `sudo`, file permissions)
+- [x] Dasar perintah jaringan di Linux (`ip a`, `ip route`, `ss`, `ping`, `traceroute`, `dig`, `curl`)
+- [x] Pengenalan SSH & Telnet (remote access menggunakan PuTTY / Windows Terminal / OpenSSH)
 
 ### 0.3 Virtualisasi & Hardware Dasar
 - [ ] Cara kerja NIC (Network Interface Card), Modem, Router, Switch, Access Point
